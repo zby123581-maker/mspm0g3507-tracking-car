@@ -1,0 +1,21 @@
+# CCS Theia 编译输出
+Debug/
+Release/
+
+# IDE 配置（个人设置不上传）
+.settings/
+.metadata/
+.ccsproject
+.project
+.cproject
+
+# Clangd 缓存
+.clangd
+**/.clangd/
+
+# Claude Code 配置
+.claude/
+
+# 临时文件
+*.tmp
+*.log
